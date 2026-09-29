@@ -44,7 +44,7 @@ url = { workspace = true }
 # files (`LNK1181: cannot open input file ...sha512_x64.o`), and the
 # MinGW build under MSYS2 fails too.
 [target.'cfg(not(windows))'.dependencies]
-sha2 = { workspace = true, features = ["asm"] }
+sha2 = { workspace = true }
 
 [target.'cfg(windows)'.dependencies]
 windows-sys = { workspace = true, features = ["Win32_Storage_FileSystem"] }
