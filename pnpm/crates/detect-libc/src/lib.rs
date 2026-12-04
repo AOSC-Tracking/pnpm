@@ -107,6 +107,7 @@ pub fn host_arch() -> &'static str {
         // distinguish them. Rust's two arch values both map here.
         "powerpc64" | "powerpc64le" => "ppc64",
         "loongarch64" => "loong64",
+        "mips64" if cfg!(target_endian = "little") => "mips64el",
         other => other,
     }
 }
